@@ -2,6 +2,8 @@
 
 A full-stack caption studio for South Asian short-form creators that generates accurate, word-level synced **Tanglish** (plus native Tamil and English) captions for Instagram Reels, YouTube Shorts, and vertical videos.
 
+**Live App:** [https://ais-pre-ipxvrxnp74b3dyhlrx75re-757042473226.asia-southeast1.run.app](https://ais-pre-ipxvrxnp74b3dyhlrx75re-757042473226.asia-southeast1.run.app)
+
 ## Features
 
 - **Multi-Dialect Transcription & Script Support**
