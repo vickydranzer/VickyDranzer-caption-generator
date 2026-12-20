@@ -1,0 +1,6 @@
+{
+  "name": "VideoCaptions.ai — Tanglish Captions Generator",
+  "description": "Generate animated Tanglish captions for Instagram Reels, YouTube Shorts, and TikTok with word-level timing, creator presets, SRT export, and burned-in video export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
